@@ -1,1 +1,3 @@
-Welcome to the TablacusDiskRomLite wiki!
+# ファンクションコール
+
+https://github.com/tablacus/TablacusDiskRomLite/wiki/functioncall
