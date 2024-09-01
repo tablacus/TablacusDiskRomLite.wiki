@@ -1,3 +1,2 @@
-# ファンクションコール
+# [ファンクションコール](https://github.com/tablacus/TablacusDiskRomLite/wiki/functioncall)
 
-https://github.com/tablacus/TablacusDiskRomLite/wiki/functioncall
