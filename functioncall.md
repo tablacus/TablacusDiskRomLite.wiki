@@ -1,5 +1,5 @@
 
-| 番号 | label | ファンクション | CP/M互換 | MSX-DOS1互換 | MSX-DOS2互換 | LSX-Dodgers互換 |
+| fn | label | ファンクション | CP/M互換 | MSX-DOS1互換 | MSX-DOS2互換 | LSX-Dodgers互換 |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | $00 | _TERM0 | プログラム終了 | 〇 | 〇 | 〇 | 〇 |
 | $01 | _CONIN | コンソール入力 | 〇 | 〇 | 〇 | 〇 |
